@@ -1674,6 +1674,22 @@ if __name__ == "__main__":
         layout="wide",
         initial_sidebar_state="expanded"
     )
-    
+    # 🔒 Hide Streamlit default UI (top bar, footer)
+    hide_streamlit_style = """
+        <style>
+        header {visibility: hidden;}
+        footer {visibility: hidden;}
+        #MainMenu {visibility: hidden;}
+        </style>
+    """
+    st.markdown(hide_streamlit_style, unsafe_allow_html=True)
+    hide_streamlit_style = """
+        <style>
+        header {visibility: hidden;}
+        footer {visibility: hidden;}
+        #MainMenu {visibility: hidden;}
+        </style>
+    """
+    st.markdown(hide_streamlit_style, unsafe_allow_html=True)
     # Run the main app
     main()
