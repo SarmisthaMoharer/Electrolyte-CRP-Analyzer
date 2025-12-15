@@ -883,23 +883,23 @@ def main():
         
         # Patient Stats
         st.markdown('<div class="custom-divider"></div>', unsafe_allow_html=True)
-        st.markdown('<div class="sidebar-header">👥 Patient Stats</div>', unsafe_allow_html=True)
+        # st.markdown('<div class="sidebar-header">👥 Patient Stats</div>', unsafe_allow_html=True)
         
-        col1, col2 = st.columns(2)
-        with col1:
-            st.markdown("""
-            <div class="metric-card">
-                <div class="metric-value">248</div>
-                <div class="metric-label">Total</div>
-            </div>
-            """, unsafe_allow_html=True)
-        with col2:
-            st.markdown("""
-            <div class="metric-card">
-                <div class="metric-value">12</div>
-                <div class="metric-label">Today</div>
-            </div>
-            """, unsafe_allow_html=True)
+        # col1, col2 = st.columns(2)
+        # with col1:
+        #     st.markdown("""
+        #     <div class="metric-card">
+        #         <div class="metric-value">248</div>
+        #         <div class="metric-label">Total</div>
+        #     </div>
+        #     """, unsafe_allow_html=True)
+        # with col2:
+        #     st.markdown("""
+        #     <div class="metric-card">
+        #         <div class="metric-value">12</div>
+        #         <div class="metric-label">Today</div>
+        #     </div>
+        #     """, unsafe_allow_html=True)
     
     # Main content based on mode
     if "Electrolyte" in app_mode:
